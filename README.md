@@ -24,8 +24,8 @@
 <br/>
 
 <!-- Replace YOUR_* with your real links, then delete this comment -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyank-chandarana-25b1a9326/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BMPIFk1DFQoeVdLjo%2F211Rw%3D%3D)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyank8114@gmail.com)
 
 <br/>
 
