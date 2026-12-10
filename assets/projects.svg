@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Projects">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.n{font-size:16px;font-weight:700} .tg{font-size:11px;fill:#8b949e;letter-spacing:1px} .b{font-size:13px;fill:#e6edf3}
+.card{opacity:0;transform:translateY(10px);animation:in .6s ease-out forwards}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes in{to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.ln,.chip,.card{opacity:1!important;transform:none!important}.role{opacity:0}.role:first-of-type{opacity:1}}
+</style>
+<rect width="900" height="290" rx="12" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="899" height="289" rx="12" fill="none" stroke="#30363d"/>
+<text x="30" y="34" style="font-size:12px;fill:#8b949e;letter-spacing:2px">// SELECTED WORK</text>
+<g class="card" style="animation-delay:0.0s">
+<rect x="30" y="56" width="201" height="210" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="30" y="56" width="201" height="4" rx="2" fill="#7ee787"/>
+<text x="48" y="94" class="n" fill="#7ee787">arduino-shield</text>
+<text x="48" y="116" class="tg">PCB DESIGN</text>
+<text x="48" y="148" class="b">Custom Uno shield V1</text><text x="48" y="170" class="b">EasyEDA 2-layer PCB,</text><text x="48" y="192" class="b">SMD assembled. TMP75</text><text x="48" y="214" class="b">temp sensor, MOSFET</text><text x="48" y="236" class="b">motor, 2 servos.</text>
+<circle cx="209" cy="244" r="5" fill="#7ee787" class="pulse" style="animation-delay:0.0s"/>
+</g><g class="card" style="animation-delay:0.2s">
+<rect x="243" y="56" width="201" height="210" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="243" y="56" width="201" height="4" rx="2" fill="#79c0ff"/>
+<text x="261" y="94" class="n" fill="#79c0ff">door-lock-fpga</text>
+<text x="261" y="116" class="tg">FPGA / VERILOG</text>
+<text x="261" y="148" class="b">Nexys A7 door lock</text><text x="261" y="170" class="b">3-bit password, 3</text><text x="261" y="192" class="b">tries then timed</text><text x="261" y="214" class="b">lockout. Debounce +</text><text x="261" y="236" class="b">testbench included.</text>
+<circle cx="422" cy="244" r="5" fill="#79c0ff" class="pulse" style="animation-delay:0.4s"/>
+</g><g class="card" style="animation-delay:0.4s">
+<rect x="456" y="56" width="201" height="210" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="456" y="56" width="201" height="4" rx="2" fill="#ffa657"/>
+<text x="474" y="94" class="n" fill="#ffa657">16-bit-alu</text>
+<text x="474" y="116" class="tg">DIGITAL LOGIC</text>
+<text x="474" y="148" class="b">16-bit ALU designed</text><text x="474" y="170" class="b">and simulated in</text><text x="474" y="192" class="b">Logisim.</text>
+<circle cx="635" cy="244" r="5" fill="#ffa657" class="pulse" style="animation-delay:0.8s"/>
+</g><g class="card" style="animation-delay:0.6s">
+<rect x="669" y="56" width="201" height="210" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="669" y="56" width="201" height="4" rx="2" fill="#d2a8ff"/>
+<text x="687" y="94" class="n" fill="#d2a8ff">smart-dustbin</text>
+<text x="687" y="116" class="tg">EMBEDDED</text>
+<text x="687" y="148" class="b">Smart dustbin</text><text x="687" y="170" class="b">project.</text>
+<circle cx="848" cy="244" r="5" fill="#d2a8ff" class="pulse" style="animation-delay:1.2000000000000002s"/>
+</g>
+</svg>
