@@ -16,10 +16,10 @@
 
 <br/>
 
-[![Arduino Shield](https://img.shields.io/badge/arduino--shield-7ee787?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Arduino-Shield)
-[![Door Lock FPGA](https://img.shields.io/badge/door--lock--fpga-79c0ff?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Artix-7-door-lock-SystemVerilog-FPGA-)
-[![16-bit ALU](https://img.shields.io/badge/16--bit--alu-ffa657?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/16-bit-ALU-on-Logisim)
-[![Smart Dustbin](https://img.shields.io/badge/smart--dustbin-d2a8ff?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Smart-dustbin)
+[![Arduino Shield](https://github.com/priyank-chandarana/Arduino-Shield)
+[![Door Lock FPGA](https://github.com/priyank-chandarana/Artix-7-door-lock-SystemVerilog-FPGA)
+[![16-bit ALU](https://github.com/priyank-chandarana/16-bit-ALU-on-Logisim)
+[![Smart Dustbin](https://github.com/priyank-chandarana/Smart-dustbin)
 
 <br/>
 
