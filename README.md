@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**priyank-chandarana/priyank-chandarana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/header.svg" alt="Priyank Chandarana - ICT undergraduate, FPGA and embedded hardware builder" width="100%"/>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/terminal.svg" alt="Terminal intro" width="100%"/>
+
+<br/>
+
+<img src="assets/skills.svg" alt="Skills" width="100%"/>
+
+<br/>
+
+<img src="assets/projects.svg" alt="Selected work" width="100%"/>
+
+<br/>
+
+[![Arduino Shield](https://img.shields.io/badge/arduino--shield-7ee787?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Arduino-Shield)
+[![Door Lock FPGA](https://img.shields.io/badge/door--lock--fpga-79c0ff?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Artix-7-door-lock-SystemVerilog-FPGA-)
+[![16-bit ALU](https://img.shields.io/badge/16--bit--alu-ffa657?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/16-bit-ALU-on-Logisim)
+[![Smart Dustbin](https://img.shields.io/badge/smart--dustbin-d2a8ff?style=for-the-badge&labelColor=0d1117)](https://github.com/Mihir-upadhyay/Smart-dustbin)
+
+<br/>
+
+<!-- Replace YOUR_* with your real links, then delete this comment -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+<br/>
+
+<img src="assets/footer.svg" alt="End of transmission" width="100%"/>
+
+</div>
